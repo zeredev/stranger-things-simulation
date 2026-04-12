@@ -4,7 +4,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![NetBeans](https://img.shields.io/badge/IDE-NetBeans-1B6AC6?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white)
 
-Este proyecto es una simulación avanzada de sistemas concurrentes y distribuidos basada en el universo de *Stranger Things*. Desarrollado para la asignatura de **Programación Avanzada** (Convocatoria Mayo 2026).
+Este proyecto es una simulación avanzada de sistemas concurrentes y distribuidos basada en el universo de *Stranger Things*. Desarrollado para la asignatura de **Programación Avanzada**.
 
 ---
 
@@ -13,7 +13,8 @@ Este proyecto es una simulación avanzada de sistemas concurrentes y distribuido
 El software modela la lucha entre los habitantes de Hawkins y las criaturas de la dimensión paralela liderada por Vecna. Se enfoca en la resolución de problemas de sincronización, gestión de hilos y acceso remoto.
 
 ### 🛠️ Tecnologías Utilizadas
-* **Lenguaje:** Java 17+
+* **Lenguaje:** Java 17+-
+* **Compilador:** JDK 25
 * **Concurrencia:** Threads, `ReentrantLock`, `Condition`, `Semaphore`.
 * **Comunicación:** RMI (Remote Method Invocation) / Sockets.
 * **Persistencia:** Logs en tiempo real en archivo `.txt`.
@@ -58,6 +59,8 @@ El proyecto incluye un **Cliente Remoto** que permite visualizar:
 > Todos los eventos críticos se vuelcan automáticamente en el fichero `hawkins.txt` con precisión de milisegundos.
 
 ---
+##Aviso
+Este repositorio únicamente existe con fines educativos. Cualquier copia o uso entero o parcial para la realizacion de una actividad evaluativa de la Universidad de Alcalá de Henares (UAH) de similares características no está autorizado. Si se hace un mal uso de este repositorio, la responsabilidad recaerá en dicha persona que decida usarlo. __No me hago responsable de cualquier mal uso que se le pueda dar__.  
 
 ## 🚀 Instalación y Ejecución
 
