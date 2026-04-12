@@ -59,7 +59,7 @@ El proyecto incluye un **Cliente Remoto** que permite visualizar:
 > Todos los eventos críticos se vuelcan automáticamente en el fichero `hawkins.txt` con precisión de milisegundos.
 
 ---
-##Aviso
+## Aviso
 Este repositorio únicamente existe con fines educativos. Cualquier copia o uso entero o parcial para la realizacion de una actividad evaluativa de la Universidad de Alcalá de Henares (UAH) de similares características no está autorizado. Si se hace un mal uso de este repositorio, la responsabilidad recaerá en dicha persona que decida usarlo. __No me hago responsable de cualquier mal uso que se le pueda dar__.  
 
 ## 🚀 Instalación y Ejecución
