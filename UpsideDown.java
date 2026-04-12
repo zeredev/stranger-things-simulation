@@ -1,0 +1,59 @@
+
+package Mundos;
+
+import Localizaciones.Colmena;
+import Localizaciones.Zona;
+import Recursos.RegistroHawkins;
+import java.util.ArrayList;
+
+/**
+ *
+ * @author zerep
+ */
+public class UpsideDown {
+    private Zona laboratorio;
+    private Zona bosque;
+    private Zona centroComercial;
+    private Zona alcantarillado;
+    private Colmena colmena;
+    
+    public UpsideDown(RegistroHawkins registro){
+        this.bosque = new Zona("Bosque");
+        this.laboratorio = new Zona("Laboratorio");
+        this.centroComercial = new Zona("Centro Comercial");
+        this.alcantarillado = new Zona("Alcantarillado");
+        this.colmena = new Colmena("Colmena", registro, this);
+    }
+    
+    public Zona getZonaAleatoria(){
+        ArrayList<Zona> zonasUpsideDown = new ArrayList<>();
+        zonasUpsideDown.add(laboratorio);
+        zonasUpsideDown.add(bosque);
+        zonasUpsideDown.add(centroComercial);
+        zonasUpsideDown.add(alcantarillado);
+        zonasUpsideDown.add(colmena);
+        
+        int numeroSorpresa = (int) (Math.random() * zonasUpsideDown.size());
+        return zonasUpsideDown.get(numeroSorpresa);
+    }
+    
+    public Zona getLaboratorio(){
+        return laboratorio;
+    }
+    
+    public Zona getBosque(){
+        return bosque;
+    }
+    
+    public Zona getCentroComercial(){
+        return centroComercial;
+    }
+    
+    public Zona getAlcantarillado(){
+        return alcantarillado;
+    }
+    
+    public Colmena getColmena(){
+        return colmena;
+    }    
+}
