@@ -15,7 +15,7 @@ El software modela la lucha entre los habitantes de Hawkins y las criaturas de l
 ### 🛠️ Tecnologías Utilizadas
 * **Lenguaje:** Java 17+-
 * **Compilador:** JDK 25
-* **Concurrencia:** Threads, `ReentrantLock`, `Condition`, `Semaphore`.
+* **Concurrencia:** Uso de Threads y mecanismos de comunicación sincronizada.
 * **Comunicación:** RMI (Remote Method Invocation) / Sockets.
 * **Persistencia:** Logs en tiempo real en archivo `.txt`.
 
