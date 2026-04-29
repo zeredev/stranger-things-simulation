@@ -16,6 +16,7 @@ public class UpsideDown {
     private Zona centroComercial;
     private Zona alcantarillado;
     private Colmena colmena;
+    private ArrayList<Zona> zonasUpsideDown;
     
     public UpsideDown(RegistroHawkins registro){
         this.bosque = new Zona("Bosque");
@@ -23,16 +24,15 @@ public class UpsideDown {
         this.centroComercial = new Zona("Centro Comercial");
         this.alcantarillado = new Zona("Alcantarillado");
         this.colmena = new Colmena("Colmena", registro, this);
-    }
-    
-    public Zona getZonaAleatoria(){
-        ArrayList<Zona> zonasUpsideDown = new ArrayList<>();
+        this.zonasUpsideDown = new ArrayList<>();
         zonasUpsideDown.add(laboratorio);
         zonasUpsideDown.add(bosque);
         zonasUpsideDown.add(centroComercial);
         zonasUpsideDown.add(alcantarillado);
-        zonasUpsideDown.add(colmena);
-        
+       
+    }
+    
+    public Zona getZonaAleatoria(){
         int numeroSorpresa = (int) (Math.random() * zonasUpsideDown.size());
         return zonasUpsideDown.get(numeroSorpresa);
     }
@@ -56,4 +56,18 @@ public class UpsideDown {
     public Colmena getColmena(){
         return colmena;
     }    
+    
+    public Zona zonaConMasNinos(){
+        Zona zonaGanadora = null;
+        int maxNinos = -1;
+        
+        for(Zona zonaActual : zonasUpsideDown){
+            int ninosAqui = zonaActual.getNinosEnZona();
+            if(ninosAqui > maxNinos){
+                maxNinos = ninosAqui;
+                zonaGanadora = zonaActual;
+            }
+        }
+        return zonaGanadora; 
+    }
 }

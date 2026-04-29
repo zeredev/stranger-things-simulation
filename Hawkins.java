@@ -37,8 +37,14 @@ public class Hawkins {
         return sotanoByers;
     }
     
-    public void depositarSangre(){
-        sangreVecnaRecolectada.getAndIncrement();
+    public void depositarSangre(int veces){
+        for(int i = 0; i < veces; i++){
+            sangreVecnaRecolectada.getAndIncrement();
+        }
+    }
+    
+    public int getSangreRecolectada(){
+        return sangreVecnaRecolectada.get();
     }
 }
 
