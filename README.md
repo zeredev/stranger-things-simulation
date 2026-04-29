@@ -1,4 +1,4 @@
-# 🕸️ La Batalla de Hawkins: Simulación del Mundo del Revés
+# Batalla de Hawkins: Simulación del Mundo del Revés
 
 ![Versión](https://img.shields.io/badge/Versión-1.0-red?style=for-the-badge&logo=netflix)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
